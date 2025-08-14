@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pytest_cache/
+.venv*/
+.venv
+.venv311/
+
+# Editors/OS
+.DS_Store
+.idea/
+.vscode/
+
+# Local data & indexes
+.chroma/
+data/
+!data/.gitkeep
+
+# Env / secrets
+.env
+.env.*
+
+# Streamlit
+.streamlit/secrets.toml

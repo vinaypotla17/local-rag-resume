@@ -1,0 +1,20 @@
+streamlit>=1.34,<2
+
+# Core LangChain stack (kept in the same minor band)
+langchain>=0.2.12,<0.3
+langchain-community>=0.2.12,<0.3
+langchain-text-splitters>=0.2,<0.3
+
+# Vector + embeddings
+langchain-chroma>=0.1.2,<0.2
+langchain-huggingface>=0.0.2,<0.1
+chromadb>=0.5.4,<0.6
+sentence-transformers>=2.6,<3
+pypdf>=4,<5
+
+# Env
+python-dotenv>=1.0,<2
+
+# Optional (for Streamlit Cloud / OpenAI provider)
+openai>=1.40
+langchain-openai>=0.1.7
